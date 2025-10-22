@@ -1,6 +1,6 @@
 :root {
-    --cor-coluna-esquerda: #71c98b; /* Cor da coluna esquerda */
-    --cor-coluna-direita: #e5e5e5; /* Cor da coluna direita */
+    --cor-coluna-esquerda: #71c98b;     /* Cor da coluna esquerda */
+    --cor-coluna-direita: #e5e5e5;     /* Cor da coluna direita */
     --cor-logo: #00571a;
 }
 
@@ -15,6 +15,8 @@ body {
     font-family: Arial, sans-serif;
     display: flex;
     flex-direction: row;
+    height: 100vh;
+    width: 100vw;
 }
 
 .coluna {
@@ -39,11 +41,98 @@ body {
     margin-bottom: 25px;
 }
 
+.coluna-direita h2 {
+    font: 1.2em;
+    text-align: left;
+    margin: 15px;
+}
+
+.coluna-direita p {
+    font: 0.9em sans-serif;
+    text-align: justify;
+    margin: 10px;
+}
+
+.coluna-direita li {
+    font: 0.9em sans-serif;
+    text-align: justify;
+    margin-left: 30px;
+    margin-bottom: 10px;
+}
+
 .coluna-direita {
+    display: flex;
+    flex-direction: column;
     flex-grow: 4;
+    justify-content: normal;
+    padding: 20px;
 
     background-color: var(--cor-coluna-direita);
 }
+
+.coluna-direita .info {
+    display: flex;
+    flex-direction: column;
+    background-color: #f1efefe3;
+    border-radius: 15px;
+    margin-top: 10px;
+    padding: 20px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.08);
+}
+
+
+.coluna-direita .content {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 20px;
+    background-color: #f7f7f7;
+    border-radius: 15px;
+    margin-top: 10px;
+    padding: 20px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.08);
+    flex-wrap: wrap;
+}
+
+.coluna-direita .vantagens,
+.coluna-direita .desvantagens,
+.coluna-direita .cultivos,
+.coluna-direita .outras-info {
+    flex: 1 1 200px;
+    padding: 15px;
+    border-radius: 10px;
+    color: white;
+    font-weight: 600;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.coluna-direita .vantagens {
+    background-color: #288f62;
+}
+
+.coluna-direita .desvantagens {
+    background-color: #3ab97a;
+}
+
+.coluna-direita .cultivos {
+    background-color: #a7d957;
+    color: #2c3e50;
+}
+
+.coluna-direita .outras-info {
+    background-color: #58b19f;
+}
+
+.coluna-direita .info:hover,
+.coluna-direita .vantagens:hover,
+.coluna-direita .desvantagens:hover,
+.coluna-direita .cultivos:hover,
+.coluna-direita .outras-info:hover {
+    transform: scale(1.03);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+}
+
 
 .coluna-esquerda ul {
     list-style: none;
@@ -66,9 +155,9 @@ body {
     transition: background-color 0.3s;
 }
 
-.coluna-esquerda a:hover {   
+.coluna-esquerda a:hover {
     background-color: var(--cor-coluna-esquerda);
-    color:black;    
+    color: black;
     font-weight: 600;
 }
 
